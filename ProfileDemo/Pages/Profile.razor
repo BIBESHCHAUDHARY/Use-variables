@@ -1,0 +1,45 @@
+<h3>Student Profile</h3>
+
+<div class="profile-container">
+    <img src="@photoPath" alt="Student Photo" class="student-photo" />
+    <div class="profile-info">
+        <p><strong>Student Name:</strong> @studentName</p>
+        <p><strong>Course Name:</strong> @courseName</p>
+        <p><strong>Batch Year:</strong> @batchYear</p>
+    </div>
+</div>
+
+@code {
+    private string photoPath = "https://via.placeholder.com/200";
+    private string studentName = "Bibesh Chaudhary";
+    private string courseName = ".Bit Degree";
+    private string batchYear = "2025";
+}
+
+<style>
+    .profile-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .student-photo {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 20px;
+        border: 3px solid #007bff;
+    }
+
+    .profile-info {
+        text-align: center;
+    }
+
+    .profile-info p {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+</style>
+
